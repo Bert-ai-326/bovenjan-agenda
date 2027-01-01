@@ -281,36 +281,6 @@ ATTACH;FMTTYPE=image/jpeg:https://raw.githubusercontent.com/Bert-ai-326/b
  ovenjan-agenda/main/logos/c28b1a1cf722d07e.jpg
 END:VEVENT
 BEGIN:VEVENT
-UID:bovenjan-67304240@boven-jan.nl
-DTSTAMP:20270101T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270107T183000
-DTEND;TZID=Europe/Amsterdam:20270107T200000
-SUMMARY:Naastenavond verslaving
-DESCRIPTION:Voor\n\nAlle naasten\, ouders\, partners\, kinderen\, en kenn
- issen van mensen met een verslavingsprobleem.\n\nWaar\, Wanneer\n\nDonde
- rdag 1 en 8 oktober van 18.30 20.00 uur.\n\nLocatie:\n\nWestzijde 120-12
- 2\, 1506EJ Zaandam\n\nU kunt naar binnen via de voorzijde.\n\nBezoekers 
- uit andere regio’s zijn natuurlijk ook welkom!\n\nAanmelden?\n\nMail n
- aar preventie@brijder.nl\n\nLet op: de voorlichting bestaat uit twee bij
- eenkomsten. Beide avonden zijn nodig om het volledige programma te kunne
- n volgen en alle informatie te ontvangen. Aanmelding geldt daarom voor z
- owel 1 als 8 oktober.\n\nInhoud\n\nLeven naast iemand met verslavingspro
- blematiek is niet makkelijk. Om u een steuntje in de rug te geven organi
- seren we twee avonden voor naasten. Tijdens deze avonden krijgt u onder 
- andere informatie over: Hoe verslaving werkt\, middelenkennis\, wat de g
- evolgen zijn van verslavingsproblemen en wat u beter wel of niet kunt do
- en vanuit uw positie. Ook kijken we naar hoe u goed voor jezelf kunt bli
- jven zorgen.\n\nOrganisatie: Brijder Verslavingszorg\n\nMeer informatie 
- en aanmelden: https://www.brijder.nl
-LOCATION:Westzijde 120-122\, 1506 EJ Zaandam
-URL:https://www.boven-jan.nl/events?p_p_id=1_WAR_eventsportlet&p_p_lifecy
- cle=0&p_p_state=maximized&p_p_mode=view&_1_WAR_eventsportlet_jspPage=%2F
- directory%2Fview_event.jsp&_1_WAR_eventsportlet_eventsEntryId=67304240
-SEQUENCE:218408173
-ATTACH;FMTTYPE=image/jpeg:https://raw.githubusercontent.com/Bert-ai-326/b
- ovenjan-agenda/main/logos/15618f89328325cb.jpg
-END:VEVENT
-BEGIN:VEVENT
 UID:bovenjan-65424790@boven-jan.nl
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=Europe/Amsterdam:20270107T190000
@@ -5844,5 +5814,31 @@ URL:https://www.boven-jan.nl/events?p_p_id=1_WAR_eventsportlet&p_p_lifecy
 SEQUENCE:1206688313
 ATTACH;FMTTYPE=image/jpeg:https://raw.githubusercontent.com/Bert-ai-326/b
  ovenjan-agenda/main/logos/7252883ef6ee44d4.jpg
+END:VEVENT
+BEGIN:VEVENT
+UID:bovenjan-64300047@boven-jan.nl
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270401T100000
+DTEND;TZID=Europe/Amsterdam:20270401T123000
+SUMMARY:Familiehuiskamer Heerlen
+DESCRIPTION:De Familiehuiskamer is bedoeld voor iedereen die te maken hee
+ ft met een naaste met psychische kwetsbaarheid.\n\nHier kunnen naasten t
+ erecht met hun vragen\, of gewoon samen zijn met andere naasten.\n\nEr i
+ s altijd een gastvrouw/-heer aanwezig die ook ervaringsdeskundig is. We 
+ bieden een luisterend oor en denken mee.\n\nDe huiskamer Heerlen wordt g
+ eorganiseerd door Ypsilon Limburg in samenwerking met Buurtteams Heerlen
+ .\n\nHet is op basis van inloop maar er kan ook een afspraak gemaakt wor
+ den als iemand persoonlijk zijn verhaal kwijt wil.\n\nDe familiehuiskame
+ r is iedere donderdag te bezoeken van 10.00 tot 12.30 uur.\n\nLocatie: A
+ ctiviteitenpunt de Mijngang\, Huskensweg 37\, Heerlen\n\nOrganisatie: Yp
+ silon
+LOCATION:Huskensweg 37 Heerlen
+URL:https://www.boven-jan.nl/web/group-4886466/agenda?p_p_id=1_WAR_events
+ portlet&p_p_lifecycle=0&p_p_state=maximized&p_p_mode=view&_1_WAR_eventsp
+ ortlet_jspPage=%2Fdirectory%2Fview_event.jsp&_1_WAR_eventsportlet_events
+ EntryId=64300047
+SEQUENCE:1737550516
+ATTACH;FMTTYPE=image/jpeg:https://raw.githubusercontent.com/Bert-ai-326/b
+ ovenjan-agenda/main/logos/f2ee94ca5fcc7469.jpg
 END:VEVENT
 END:VCALENDAR

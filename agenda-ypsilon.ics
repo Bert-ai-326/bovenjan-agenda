@@ -5841,4 +5841,24 @@ SEQUENCE:1737550516
 ATTACH;FMTTYPE=image/jpeg:https://raw.githubusercontent.com/Bert-ai-326/b
  ovenjan-agenda/main/logos/f2ee94ca5fcc7469.jpg
 END:VEVENT
+BEGIN:VEVENT
+UID:bovenjan-63381508@boven-jan.nl
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270401T193000
+DTEND;TZID=Europe/Amsterdam:20270401T220000
+SUMMARY:Ypsalon Wageningen
+DESCRIPTION:De Ypsalon Wageningen is voor ouders\, partners\, kinderen of
+  brussen van iemand met een verhoogde psychische kwetsbaarheid.\n\nJe ku
+ nt er ervaringen uitwisselen en elkaar steunen.\n\nAanmelden voor een ke
+ nnismakingsgesprek bij Ineke Hamstra via e-mail: ineke@gezina.net of T (
+ 06) 12246362.\n\nOrganisatie: Ypsilon
+LOCATION:Wageningen
+URL:https://www.boven-jan.nl/web/group-4886466/agenda?p_p_id=1_WAR_events
+ portlet&p_p_lifecycle=0&p_p_state=maximized&p_p_mode=view&_1_WAR_eventsp
+ ortlet_jspPage=%2Fdirectory%2Fview_event.jsp&_1_WAR_eventsportlet_events
+ EntryId=63381508
+SEQUENCE:666724450
+ATTACH;FMTTYPE=image/jpeg:https://raw.githubusercontent.com/Bert-ai-326/b
+ ovenjan-agenda/main/logos/8e7a6ff517aaced1.jpg
+END:VEVENT
 END:VCALENDAR
